@@ -1,1 +1,5 @@
-Welcome to the saferoute-id-api wiki!
+## Akses API
+
+| Pengaturan | Value saat demo |
+| --- | --- |
+| Base URL | `http://127.0.0.1:8000` |
