@@ -2,4 +2,5 @@
 
 | Pengaturan | Value saat demo |
 | --- | --- |
-| Base URL | `http://127.0.0.1:8000` |
+| base URL | `http://127.0.0.1:8000` |
+| Autentikasi | tanpa token |
